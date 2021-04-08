@@ -15,7 +15,7 @@ https://www.chromatic.com/docs/cli
 Authenticating with Chromatic
     → Connecting to https://index.chromatic.com
 Authenticated with Chromatic
-    → Using project token '********f510'
+    → Using project token '************'
 Retrieving git information
 Retrieved git information
     → Commit '8d08ed9' on branch 'main'; found 1 baseline commit
