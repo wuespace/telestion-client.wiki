@@ -1,4 +1,4 @@
-# Known Bugs and fixes
+# Known Bugs and Solutions
 
 ## Publish to Chromatic not working (with errors like cannot resolve module xyz and deprecation warning about PostCSS module)
 
