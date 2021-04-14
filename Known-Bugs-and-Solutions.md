@@ -189,7 +189,8 @@ Delete and rebuild the root `package-lock.json` with an up-to-date npm.
 > Assuming you are in the root folder of the project.
 1. `rm package-lock.json`
 2. `npm install --legacy-peer-deps`
-3. `npm run story:build` (check if Storybook build is now working again)
-4. `git add package-lock.json`
-5. `git commit -m "chore: Rebuild package-lock.json"`
-6. `git push`
+3. `npm update`
+4. `npm run story:build` (check if Storybook build is now working again)
+5. `git add package-lock.json`
+6. `git commit -m "chore: Rebuild package-lock.json"`
+7. `git push`
